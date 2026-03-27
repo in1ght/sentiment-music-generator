@@ -1,0 +1,2 @@
+model_checkpoint_path: "generative_ckpt_4"
+all_model_checkpoint_paths: "generative_ckpt_4"

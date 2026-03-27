@@ -1,0 +1,24 @@
+name: tsamug
+channels:
+  - conda-forge
+  - defaults
+  - pytorch
+dependencies:
+  - python=3.10
+  - ipykernel
+  - jupyter
+  - numpy>=1.26,<3
+  - scikit-learn>=1.4
+  - pip
+  - setuptools
+  - wheel
+  - cudatoolkit=11.8
+  - pytorch
+  - torchvision
+  - torchaudio
+  - pip:
+      - "tensorflow>=2.20,<2.21"
+      - "tf-keras>=2.20,<2.21"
+      - "transformers<5"
+      - "tqdm>=4.66"
+      - "music21>=9.0"
